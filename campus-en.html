@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="description" content="Academic calendar and office telephone directory for the School of New Energy, Inner Mongolia University of Technology." />
+    <title>Campus Information | Hongwei (Ricky) Niu</title>
+    <link rel="stylesheet" href="styles.css?v=20261127-campus-v2" />
+    <script src="campus.js?v=20261127-bilingual" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body class="campus-page">
+    <header class="site-header">
+      <a class="campus-home-link" href="en.html">Hongwei (Ricky) Niu</a>
+      <nav class="site-nav" aria-label="Campus information navigation">
+        <a href="#calendar">Calendar</a>
+        <a href="#contacts">Directory</a>
+        <a href="en.html">Homepage</a>
+        <a class="language-link" href="campus.html" lang="zh-CN">中文</a>
+      </nav>
+    </header>
+    <main class="container campus-main">
+      <header class="campus-heading">
+        <img src="assets/logos/imut-university-logo.png" alt="Inner Mongolia University of Technology emblem" width="64" height="64" />
+        <div><p class="section-kicker">Campus</p><h1>Campus Information</h1><p>Inner Mongolia University of Technology · School of New Energy</p></div>
+      </header>
+      <div class="campus-layout">
+        <section id="calendar" class="campus-calendar" aria-labelledby="calendar-title">
+          <div class="campus-section-heading"><div><h2 id="calendar-title">Academic Calendar</h2><p>Fall Semester 2026</p></div><span id="termStatus" class="term-status"></span></div>
+          <label class="calendar-month-label" for="calendarMonth">Month</label>
+          <select id="calendarMonth" class="calendar-month">
+            <option value="2026-08">August 2026</option><option value="2026-09">September 2026</option>
+            <option value="2026-10">October 2026</option><option value="2026-11">November 2026</option>
+            <option value="2026-12">December 2026</option><option value="2027-01">January 2027</option>
+            <option value="2027-02">February 2027</option>
+          </select>
+          <div class="month-grid" id="monthGrid" role="table" aria-label="Monthly academic calendar"></div>
+          <div class="calendar-legend"><span class="legend-teaching">Teaching</span><span class="legend-exam">Exams</span><span class="legend-break">Winter Break</span></div>
+          <dl class="term-dates">
+            <div><dt>Teaching (returning students)</dt><dd>Aug 31, 2026 - Jan 1, 2027</dd></div>
+            <div><dt>Teaching (new students)</dt><dd>Sep 21, 2026 - Jan 1, 2027</dd></div>
+            <div><dt>Examinations</dt><dd>Jan 4-15, 2027</dd></div>
+            <div><dt>Winter break</dt><dd>Jan 18 - Feb 26, 2027</dd></div>
+          </dl>
+        </section>
+        <section id="contacts" class="campus-contacts" aria-labelledby="contacts-title">
+          <div class="campus-section-heading"><div><h2 id="contacts-title">Campus Directory</h2><p>School of New Energy · Administrative Offices</p></div><span class="contact-count" id="contactCount" role="status">15 contacts</span></div>
+          <label class="contact-search-label" for="contactSearch">Find a telephone number</label>
+          <input class="contact-search" id="contactSearch" type="search" placeholder="Search office, room or number" autocomplete="off" />
+          <div class="contact-table-wrap"><table class="contact-table">
+            <thead><tr><th scope="col">Department / Office</th><th scope="col">Room</th><th scope="col">Telephone</th></tr></thead>
+            <tbody id="contactRows">
+              <tr><td>Green Hydrogen Research Center</td><td>B1-404</td><td>0477-2787350</td></tr>
+              <tr><td>New Materials and Chemical Engineering Research Center</td><td>B1-404</td><td>0477-2787351</td></tr>
+              <tr><td>Low-Carbon Combustion Technology Research Center</td><td>B1-406</td><td>0477-2787352</td></tr>
+              <tr><td>New Power Systems Research Center</td><td>B1-406</td><td>0477-2787353</td></tr>
+              <tr><td>Wind and Solar Energy Research Center</td><td>B1-408</td><td>0477-2787354</td></tr>
+              <tr><td>Energy Storage Technology Research Center</td><td>B1-408</td><td>0477-2787355</td></tr>
+              <tr><td>Intelligent Equipment and Facilities Research Center</td><td>B1-410</td><td>0477-2787356</td></tr>
+              <tr><td>Experimental Center<span class="contact-detail">Research</span></td><td>B1-410</td><td>0477-2787357</td></tr>
+              <tr><td>General Office</td><td>B1-308</td><td>0477-2787395</td></tr>
+              <tr><td>Academic Affairs Office</td><td>B1-310</td><td>0477-2787396</td></tr>
+              <tr><td>Research and Discipline Development Office<span class="contact-detail">Discipline development</span></td><td>B1-310</td><td>0477-2787397</td></tr>
+              <tr><td>Research and Discipline Development Office<span class="contact-detail">Research; talent recruitment</span></td><td>B1-310</td><td>0477-2787398</td></tr>
+              <tr><td>Student Affairs Office<span class="contact-detail">Party organization; Youth League Committee</span></td><td>B1-309</td><td>0477-2787399</td></tr>
+              <tr><td>Student Affairs Office<span class="contact-detail">Psychological counseling</span></td><td>B1-309</td><td>0477-2787358</td></tr>
+              <tr><td>Experimental Center<span class="contact-detail">Undergraduate teaching</span></td><td>B1-307</td><td>0477-2787400</td></tr>
+            </tbody>
+          </table></div>
+          <p class="contact-empty" id="contactEmpty" hidden>No matching contacts</p>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer"><div class="container footer-inner"><p>Inner Mongolia University of Technology · Campus Information</p><a href="en.html">Back to Homepage</a></div></footer>
+  </body>
+</html>

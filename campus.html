@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="description" content="内蒙古工业大学校历与新能源学院行政办公电话查询。" />
+    <title>校内信息 | 牛宏伟</title>
+    <link rel="stylesheet" href="styles.css?v=20261127-campus-v2" />
+    <script src="campus.js?v=20261127-bilingual" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body class="campus-page">
+    <header class="site-header">
+      <a class="campus-home-link" href="index.html">牛宏伟 · 个人主页</a>
+      <nav class="site-nav" aria-label="校内信息导航">
+        <a href="#calendar">校历</a>
+        <a href="#contacts">校内电话</a>
+        <a href="index.html">返回主页</a>
+        <a class="language-link" href="campus-en.html" lang="en">English</a>
+      </nav>
+    </header>
+    <main class="container campus-main">
+      <header class="campus-heading">
+        <img src="assets/logos/imut-university-logo.png" alt="内蒙古工业大学校徽" width="64" height="64" />
+        <div><p class="section-kicker">Campus</p><h1>校内信息</h1><p>内蒙古工业大学 · 新能源学院</p></div>
+      </header>
+      <div class="campus-layout">
+        <section id="calendar" class="campus-calendar" aria-labelledby="calendar-title">
+          <div class="campus-section-heading"><div><h2 id="calendar-title">校历</h2><p>2026年秋季学期</p></div><span id="termStatus" class="term-status"></span></div>
+          <label class="calendar-month-label" for="calendarMonth">月份</label>
+          <select id="calendarMonth" class="calendar-month">
+            <option value="2026-08">2026年8月</option><option value="2026-09">2026年9月</option>
+            <option value="2026-10">2026年10月</option><option value="2026-11">2026年11月</option>
+            <option value="2026-12">2026年12月</option><option value="2027-01">2027年1月</option>
+            <option value="2027-02">2027年2月</option>
+          </select>
+          <div class="month-grid" id="monthGrid" role="table" aria-label="月份校历"></div>
+          <div class="calendar-legend"><span class="legend-teaching">教学</span><span class="legend-exam">考试</span><span class="legend-break">寒假</span></div>
+          <dl class="term-dates">
+            <div><dt>教学周（老生）</dt><dd>2026.08.31—2027.01.01</dd></div>
+            <div><dt>教学周（新生）</dt><dd>2026.09.21—2027.01.01</dd></div>
+            <div><dt>考试周</dt><dd>2027.01.04—01.15</dd></div>
+            <div><dt>寒假</dt><dd>2027.01.18—02.26</dd></div>
+          </dl>
+        </section>
+        <section id="contacts" class="campus-contacts" aria-labelledby="contacts-title">
+          <div class="campus-section-heading"><div><h2 id="contacts-title">校内电话</h2><p>新能源学院行政办公电话簿</p></div><span class="contact-count" id="contactCount" role="status">15 条</span></div>
+          <label class="contact-search-label" for="contactSearch">查找电话</label>
+          <input class="contact-search" id="contactSearch" type="search" placeholder="搜索部门、办公室或号码" autocomplete="off" />
+          <div class="contact-table-wrap"><table class="contact-table">
+            <thead><tr><th scope="col">部门 / 办公室</th><th scope="col">地点</th><th scope="col">电话</th></tr></thead>
+            <tbody id="contactRows">
+              <tr><td>绿氢研究中心</td><td>B1-404</td><td>0477-2787350</td></tr>
+              <tr><td>新型材料化工研究中心</td><td>B1-404</td><td>0477-2787351</td></tr>
+              <tr><td>低碳燃烧技术研究中心</td><td>B1-406</td><td>0477-2787352</td></tr>
+              <tr><td>新型电力系统研究中心</td><td>B1-406</td><td>0477-2787353</td></tr>
+              <tr><td>风能太阳能研究中心</td><td>B1-408</td><td>0477-2787354</td></tr>
+              <tr><td>储能技术研究中心</td><td>B1-408</td><td>0477-2787355</td></tr>
+              <tr><td>智能装备设施研究中心</td><td>B1-410</td><td>0477-2787356</td></tr>
+              <tr><td>实验中心（科研）</td><td>B1-410</td><td>0477-2787357</td></tr>
+              <tr><td>综合办公室</td><td>B1-308</td><td>0477-2787395</td></tr>
+              <tr><td>教务办公室</td><td>B1-310</td><td>0477-2787396</td></tr>
+              <tr><td>科研与学科办公室<span class="contact-detail">学科</span></td><td>B1-310</td><td>0477-2787397</td></tr>
+              <tr><td>科研与学科办公室<span class="contact-detail">科研、人才招聘</span></td><td>B1-310</td><td>0477-2787398</td></tr>
+              <tr><td>学生工作办公室<span class="contact-detail">组织员办公室、团委</span></td><td>B1-309</td><td>0477-2787399</td></tr>
+              <tr><td>学生工作办公室<span class="contact-detail">心理咨询</span></td><td>B1-309</td><td>0477-2787358</td></tr>
+              <tr><td>实验中心<span class="contact-detail">本科教学</span></td><td>B1-307</td><td>0477-2787400</td></tr>
+            </tbody>
+          </table></div>
+          <p class="contact-empty" id="contactEmpty" hidden>未找到匹配的电话</p>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer"><div class="container footer-inner"><p>内蒙古工业大学 · 校内信息</p><a href="index.html">返回个人主页</a></div></footer>
+  </body>
+</html>

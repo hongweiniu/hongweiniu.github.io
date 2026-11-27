@@ -5,14 +5,14 @@
 >
   <url>
     <loc>https://hongweiniu.github.io/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hongweiniu.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hongweiniu.github.io/en.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hongweiniu.github.io/" />
   </url>
   <url>
     <loc>https://hongweiniu.github.io/en.html</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hongweiniu.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://hongweiniu.github.io/en.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hongweiniu.github.io/" />
@@ -20,5 +20,17 @@
   <url>
     <loc>https://hongweiniu.github.io/moments.html</loc>
     <lastmod>2026-09-10</lastmod>
+  </url>
+  <url>
+    <loc>https://hongweiniu.github.io/campus.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hongweiniu.github.io/campus.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hongweiniu.github.io/campus-en.html" />
+  </url>
+  <url>
+    <loc>https://hongweiniu.github.io/campus-en.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hongweiniu.github.io/campus.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://hongweiniu.github.io/campus-en.html" />
   </url>
 </urlset>
